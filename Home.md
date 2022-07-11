@@ -16,7 +16,12 @@ yayalint_for_vscodeのインストールの前にあらかじめayaya(YAYAの辞
 
 拡張機能一覧を開いて、yayalintの右下の設定ボタンを押して、「拡張機能の設定」を選択します。
 
+![extension](https://github.com/Tatakinov/yayalint_for_vscode/wiki/image/extension.png)
+
 ユーザータブを選択していることを確認したらYayalint_pathにyayalint.exeのパスを入力します。
+パスは絶対パスである必要があります。
+
+![extension](https://github.com/Tatakinov/yayalint_for_vscode/wiki/image/user_cfg.png)
 
 # ゴースト毎の設定
 
@@ -24,11 +29,19 @@ yayalint_for_vscodeのインストールの前にあらかじめayaya(YAYAの辞
 
 ゴーストのルートフォルダ(ghostフォルダとshellフォルダがある所)をvscodeの「ファイル-フォルダーを開く」で開きます。
 
+![extension](https://github.com/Tatakinov/yayalint_for_vscode/wiki/image/folder.png)
+
 開いたら「ファイル-名前をつけてワークスペースを保存」でルートフォルダに保存します。
+
+![extension](https://github.com/Tatakinov/yayalint_for_vscode/wiki/image/workspace.png)
 
 拡張機能一覧を開いて、yayalintの右下の設定ボタンを押して、「拡張機能の設定」を選択します。
 
 ワークスペースタブを選択してYayalint_cfgにyaya.txtのパスを入力します。
+パスはルートフォルダからの相対パスか絶対パスのどちらでも大丈夫です。
+
+![extension](https://github.com/Tatakinov/yayalint_for_vscode/wiki/image/workspace_cfg1.png)
+![extension](https://github.com/Tatakinov/yayalint_for_vscode/wiki/image/workspace_cfg2.png)
 
 # 設定完了
 
